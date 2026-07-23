@@ -1,6 +1,6 @@
 import java.util.ArrayList;
 import java.util.Scanner;
-public class Todolist {
+public class Combined {
     public static void main(String[] args){
         ArrayList<String> tasks = new ArrayList<>();
         Scanner sc = new Scanner(System.in);
