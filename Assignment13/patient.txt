@@ -1,0 +1,4 @@
+Patient ID: P505
+Name: Jane Smith
+Age: 45
+Diagnosis: Viral Fever
