@@ -10,7 +10,7 @@ public class FileHandlingDemo{
             System.out.println("Data Written successfully.\n");
 
             //Reading from file
-            FileReader reader = new FileReader("sample2.txt");
+            FileReader reader = new FileReader("sample.txt");
             BufferedReader br = new BufferedReader(reader);
             String line;
             System.out.println("Contents of file");
